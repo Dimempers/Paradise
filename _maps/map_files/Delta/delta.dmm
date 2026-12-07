@@ -10971,9 +10971,9 @@
 "csb" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/table/wood,
-/obj/item/storage/bible,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable,
+/obj/item/storage/bible/copy,
 /turf/simulated/floor/plasteel{
 	icon_state = "grimy"
 	},

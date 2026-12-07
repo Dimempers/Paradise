@@ -29592,8 +29592,8 @@
 /obj/item/stack/ore/bluespace_crystal,
 /obj/item/stack/ore/bluespace_crystal,
 /obj/item/stack/ore/bluespace_crystal,
-/obj/item/storage/bible,
 /obj/item/clothing/head/kitty,
+/obj/item/storage/bible/copy,
 /turf/simulated/floor/plating,
 /area/planetoid/lazarus/maintenance/research/science)
 "hlu" = (
@@ -53097,9 +53097,9 @@
 /area/planetoid/lazarus/security/warden)
 "ngl" = (
 /obj/structure/table/reinforced,
-/obj/item/storage/bible,
 /obj/item/reagent_containers/cup/glass/bottle/holywater,
 /obj/effect/decal/cleanable/dirt,
+/obj/item/storage/bible/copy,
 /turf/simulated/floor/plasteel{
 	dir = 10;
 	icon_state = "darkred"
@@ -61857,11 +61857,11 @@
 /area/planetoid/jungle/orbital_strike)
 "pwh" = (
 /obj/structure/table/wood,
-/obj/item/storage/bible,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /obj/structure/cable,
+/obj/item/storage/bible/copy,
 /turf/simulated/floor/plasteel{
 	icon_state = "dark"
 	},
@@ -70077,10 +70077,7 @@
 	pixel_x = 2;
 	pixel_y = 4
 	},
-/obj/item/storage/bible{
-	pixel_x = -9;
-	pixel_y = -7
-	},
+/obj/item/storage/bible/copy,
 /turf/simulated/floor/plasteel{
 	icon_state = "dark"
 	},
