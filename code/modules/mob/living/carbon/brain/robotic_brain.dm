@@ -143,7 +143,7 @@
 	if(radio_action)
 		radio_action.UpdateButtonIcon()
 
-/obj/item/mmi/robotic_brain/attempt_become_organ(obj/item/organ/external/parent, mob/living/carbon/human/target, special = ORGAN_MANIPULATION_DEFAULT, check_parents_zones = FALSE)
+/obj/item/mmi/robotic_brain/attempt_become_organ(obj/item/organ/external/parent, mob/living/carbon/human/target, special = ORGAN_MANIPULATION_DEFAULT)
 	. = ..()
 	if(. && imprinted_master)
 		to_chat(target, span_biggerdanger("You are permanently imprinted to [imprinted_master], obey [imprinted_master]'s every order and assist [imprinted_master.p_them()] in completing [imprinted_master.p_their()] goals at any cost."))
@@ -253,8 +253,7 @@
 	brainmob.forceMove(src)
 	brainmob.set_stat(CONSCIOUS)
 	brainmob.SetSilence(0)
-	brainmob.dna = new(brainmob)
-	brainmob.dna.species = new /datum/species/machine() // Else it will default to human. And we don't want to clone IRC humans now do we?
+	brainmob.dna = new /datum/dna(/datum/species/machine) // Else it will default to human. And we don't want to clone IRC humans now do we?
 	brainmob.dna.ResetSE()
 	brainmob.dna.ResetUI()
 	brainmob.remove_from_dead_mob_list()
